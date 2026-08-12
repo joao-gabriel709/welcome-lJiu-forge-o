@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JiuForge - Thank You</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+    <div id="particles-js"></div>
+    <div class="smoke-overlay"></div>
+    <div class="gradient-overlay"></div>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="logo-container reveal-fade">
+                <!-- JiuForge Logo Text / Icon -->
+                <div class="logo">
+                    <i data-lucide="shield-half" class="logo-icon"></i>
+                    <span>JIUFORGE</span>
+                </div>
+            </div>
+            
+            <h1 class="reveal-slide-up">WELCOME TO JIUFORGE</h1>
+            
+            <p class="subtitle reveal-slide-up" style="animation-delay: 0.1s">
+                Your payment has been successfully confirmed.<br>
+                Your complete training system is ready.
+            </p>
+
+            <div class="success-icon-container reveal-fade" style="transition-delay: 0.2s">
+                <div class="success-icon-glow">
+                    <i data-lucide="check-circle" class="success-icon"></i>
+                </div>
+            </div>
+
+            <div class="redirect-info reveal-fade" style="transition-delay: 0.3s">
+                <p>Redirecting automatically in <span id="countdown">8</span> seconds...</p>
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+            </div>
+
+            <a href="#" id="gdrive-link" class="btn-primary pulse-effect reveal-slide-up" style="animation-delay: 0.4s">
+                <span>ACCESS YOUR TRAINING</span>
+                <i data-lucide="arrow-right"></i>
+            </a>
+        </section>
+
+        <!-- Trust Section -->
+        <section class="trust-section">
+            <div class="trust-card reveal-up">
+                <div class="card-icon"><i data-lucide="zap"></i></div>
+                <h3>Instant Access</h3>
+            </div>
+            <div class="trust-card reveal-up" style="transition-delay: 0.1s">
+                <div class="card-icon"><i data-lucide="lock"></i></div>
+                <h3>Secure Download</h3>
+            </div>
+            <div class="trust-card reveal-up" style="transition-delay: 0.2s">
+                <div class="card-icon"><i data-lucide="infinity"></i></div>
+                <h3>Lifetime Access</h3>
+            </div>
+        </section>
+
+        <!-- What You Received -->
+        <section class="included-section">
+            <h2 class="reveal-up">WHAT'S INCLUDED</h2>
+            <div class="included-grid">
+                <div class="included-card reveal-up">
+                    <i data-lucide="check" class="check-icon"></i>
+                    <p>Complete JiuForge Performance System</p>
+                </div>
+                <div class="included-card reveal-up" style="transition-delay: 0.1s">
+                    <i data-lucide="check" class="check-icon"></i>
+                    <p>Bonus Materials</p>
+                </div>
+                <div class="included-card reveal-up" style="transition-delay: 0.2s">
+                    <i data-lucide="check" class="check-icon"></i>
+                    <p>Training Guides</p>
+                </div>
+                <div class="included-card reveal-up" style="transition-delay: 0.3s">
+                    <i data-lucide="check" class="check-icon"></i>
+                    <p>Future Updates</p>
+                </div>
+                <div class="included-card reveal-up" style="transition-delay: 0.4s">
+                    <i data-lucide="check" class="check-icon"></i>
+                    <p>Instant PDF Access</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Before You Start -->
+        <section class="before-start-section reveal-up">
+            <div class="info-box">
+                <div class="info-header">
+                    <i data-lucide="info" class="info-icon"></i>
+                    <h3>Before You Start</h3>
+                </div>
+                <p>For the best experience, save your Google Drive link and download all files to your preferred device before beginning your training.</p>
+            </div>
+        </section>
+
+        <!-- Motivational Section -->
+        <section class="motivational-section reveal-fade">
+            <blockquote class="quote">
+                "The difference between good athletes and champions is consistency."
+            </blockquote>
+            <a href="#" class="btn-primary btn-secondary-placement pulse-effect reveal-up">
+                <span>START TRAINING</span>
+                <i data-lucide="arrow-right"></i>
+            </a>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
